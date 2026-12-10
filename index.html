@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asep Syahril Evandra | Portofolio TKJ</title>
+<meta name="description" content="Portofolio Asep Syahril Evandra, siswa SMK Yadika Tanjungsari Sumedang jurusan Teknik Komputer dan Jaringan.">
+<meta name="theme-color" content="#050b16">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%23050b16'/><text x='50' y='66' font-size='54' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%2300e5ff'>A</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<div class="loader" id="loader" aria-hidden="true"><span class="loader__dot"></span></div>
+
+<header class="nav" id="nav">
+  <div class="container nav__inner">
+    <a href="#home" class="nav__logo">asep<span>.</span>dev</a>
+    <nav class="nav__menu" id="menu" aria-label="Navigasi utama">
+      <span class="nav__indicator" id="indicator"></span>
+      <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+      <a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="nav__actions">
+      <button class="icon-btn" id="themeBtn" aria-label="Ganti tema"><i data-lucide="sun-moon"></i></button>
+      <button class="icon-btn nav__burger" id="burger" aria-label="Buka menu" aria-expanded="false"><i data-lucide="menu"></i></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero__grid" aria-hidden="true"></div>
+  <div class="hero__glow" aria-hidden="true"></div>
+  <div class="container hero__inner">
+    <div class="hero__text">
+      <p class="chip"><span class="pulse"></span>Siap PKL &amp; dunia kerja</p>
+      <h1 class="hero__name"><span>Asep Syahril</span><span class="grad">Evandra</span></h1>
+      <p class="hero__role">IT Networking Enthusiast | SMK Student</p>
+      <p class="hero__desc">Siswa Teknik Komputer dan Jaringan yang lagi semangat ngejar skill baru. Suka belajar hal praktis, kerja tim, dan tantangan baru setiap hari.</p>
+      <div class="hero__cta">
+        <a href="#projects" class="btn btn--primary">Explore My Work <i data-lucide="arrow-down-right"></i></a>
+        <a href="assets/CV-Asep-Syahril-Evandra.pdf" class="btn btn--ghost" download>Download CV <i data-lucide="download"></i></a>
+      </div>
+    </div>
+    <div class="hero__visual">
+      <div class="avatar">
+        <span class="avatar__init">ASE</span>
+        <img src="assets/images/profile.jpg" alt="Foto Asep Syahril Evandra" width="380" height="460" onerror="this.remove()">
+        <i class="corner corner--tl"></i><i class="corner corner--br"></i>
+      </div>
+      <div class="float float--a glass"><i data-lucide="cpu"></i> Mikrokontroler</div>
+      <div class="float float--b glass"><i data-lucide="network"></i> Jaringan</div>
+      <div class="float float--c glass"><i data-lucide="circuit-board"></i> Rangkaian</div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="container about">
+    <div class="reveal">
+      <h2 class="title">Tentang saya</h2>
+      <p class="lead">Saya Asep, siswa jurusan Teknik Komputer dan Jaringan di SMK Yadika Tanjungsari Sumedang. Saya senang belajar hal-hal praktis, bekerja dalam tim, dan mencoba tantangan baru setiap hari.</p>
+      <p>Ketertarikan saya ada di rangkaian elektronika dan mikrokontroler, dan saya terus memperluas kemampuan ke dunia jaringan komputer. Saya cepat beradaptasi, rajin, dan terbiasa bekerja keras untuk menyelesaikan sesuatu.</p>
+    </div>
+    <div class="info-grid">
+      <article class="card reveal"><i data-lucide="graduation-cap"></i><h3>Pendidikan</h3><p>SMK Yadika Tanjungsari Sumedang</p></article>
+      <article class="card reveal"><i data-lucide="network"></i><h3>Jurusan</h3><p>Teknik Komputer dan Jaringan</p></article>
+      <article class="card reveal"><i data-lucide="heart"></i><h3>Minat</h3><p>Elektronika, mikrokontroler, jaringan</p></article>
+      <article class="card reveal"><i data-lucide="target"></i><h3>Tujuan</h3><p>Siap PKL dan dunia kerja di bidang IT</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt" id="skills">
+  <div class="container">
+    <h2 class="title reveal">Skills</h2>
+    <div class="skills">
+      <div class="reveal">
+        <h3 class="sub">Hard skills</h3>
+        <div class="skill-list">
+          <div class="skill"><i data-lucide="circuit-board"></i><div><h4>Rangkaian elektronika</h4><p>Merangkai dan membaca rangkaian dasar.</p></div><span class="level">Dikuasai</span></div>
+          <div class="skill"><i data-lucide="cpu"></i><div><h4>Mikrokontroler (Arduino)</h4><p>Pemrograman proyek Arduino.</p></div><span class="level">Dikuasai</span></div>
+          <div class="skill"><i data-lucide="network"></i><div><h4>Jaringan komputer</h4><p>Materi inti jurusan TKJ.</p></div><span class="level level--learn">Sedang dipelajari</span></div>
+        </div>
+      </div>
+      <div class="reveal">
+        <h3 class="sub">Soft skills</h3>
+        <div class="soft">
+          <div class="card"><i data-lucide="zap"></i><h4>Cepat beradaptasi</h4><p>Nyaman dengan hal baru.</p></div>
+          <div class="card"><i data-lucide="clock"></i><h4>Rajin</h4><p>Konsisten menyelesaikan tugas.</p></div>
+          <div class="card"><i data-lucide="flame"></i><h4>Kerja keras</h4><p>Tidak mudah menyerah.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="projects">
+  <div class="container">
+    <h2 class="title reveal">Projects</h2>
+    <div class="filters reveal" id="filters" role="group" aria-label="Filter proyek"></div>
+    <div class="projects" id="projectGrid"></div>
+  </div>
+</section>
+
+<section class="section section--alt" id="experience">
+  <div class="container">
+    <h2 class="title reveal">Experience</h2>
+    <ol class="timeline" id="timeline"></ol>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="container contact">
+    <div class="reveal">
+      <h2 class="title">Ayo terhubung</h2>
+      <p class="lead">Punya peluang PKL, proyek, atau sekadar ingin ngobrol? Hubungi saya lewat salah satu kanal ini.</p>
+      <div class="links">
+        <a class="btn btn--wa" href="https://wa.me/628986486310" target="_blank" rel="noopener"><i data-lucide="message-circle"></i> WhatsApp</a>
+        <a class="btn btn--ghost" href="mailto:asepevandra@gmail.com"><i data-lucide="mail"></i> Email</a>
+        <a class="btn btn--ghost" href="https://instagram.com/asep.glowing" target="_blank" rel="noopener"><i data-lucide="instagram"></i> Instagram</a>
+        <a class="btn btn--ghost" href="https://github.com/" target="_blank" rel="noopener" id="githubLink"><i data-lucide="github"></i> GitHub</a>
+      </div>
+    </div>
+    <form class="form glass reveal" id="form" novalidate>
+      <label>Nama<input name="name" type="text" autocomplete="name" required><small></small></label>
+      <label>Email<input name="email" type="email" autocomplete="email" required><small></small></label>
+      <label>Pesan<textarea name="message" rows="4" required minlength="10"></textarea><small></small></label>
+      <button class="btn btn--primary" type="submit">Kirim pesan <i data-lucide="send"></i></button>
+      <p class="form__note" id="formNote">Catatan: situs ini statis, tanpa backend. Tombol kirim membuka aplikasi email Anda dengan pesan yang sudah terisi. Untuk pengiriman langsung, hubungkan layanan seperti Formspree atau EmailJS.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <p>&copy; <span id="year"></span> Asep Syahril Evandra. Dibuat dengan HTML, CSS, dan JavaScript.</p>
+    <div class="footer__social">
+      <a href="https://wa.me/628986486310" aria-label="WhatsApp" target="_blank" rel="noopener"><i data-lucide="message-circle"></i></a>
+      <a href="mailto:asepevandra@gmail.com" aria-label="Email"><i data-lucide="mail"></i></a>
+      <a href="https://instagram.com/asep.glowing" aria-label="Instagram" target="_blank" rel="noopener"><i data-lucide="instagram"></i></a>
+    </div>
+  </div>
+</footer>
+<button class="to-top" id="toTop" aria-label="Kembali ke atas"><i data-lucide="arrow-up"></i></button>
+
+<dialog class="modal" id="modal">
+  <button class="icon-btn modal__close" id="modalClose" aria-label="Tutup"><i data-lucide="x"></i></button>
+  <div id="modalBody"></div>
+</dialog>
+
+<script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
